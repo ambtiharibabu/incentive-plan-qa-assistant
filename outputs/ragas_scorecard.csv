@@ -1,0 +1,52 @@
+question,answer,ground_truth,faithfulness,answer_relevancy,context_precision,sources
+What is the minimum attainment threshold to qualify for a payout?,"The minimum attainment threshold to qualify for a payout is **80%**, as indicated by the ""Below threshold (< 80%)"" category in the ATTAINMENT DISTRIBUTION sections of the context. Reps below 80% did not earn a payout. 
+
+Answer: **80%**.",The minimum attainment threshold is between 75% and 85% depending on the plan.,1.0,0.9,1.0,"payout_summary_08.txt, payout_summary_02.txt, payout_summary_07.txt"
+What payout percentage does a rep receive at 100-119% attainment?,Not found in plan documents.,A rep receives 100% of target incentive at 100-119% attainment.,0.0,0.0,0.0,"payout_summary_08.txt, payout_summary_07.txt, payout_summary_04.txt"
+What payout percentage does a rep receive above 120% attainment?,"The payout percentage for a rep above 120% attainment is not explicitly stated in the provided context. 
+
+**Answer:** Not found in plan documents.","A rep receives 150% of target incentive above 120% attainment, subject to a payout cap.",0.0,0.1,0.0,"payout_summary_08.txt, payout_summary_07.txt, payout_summary_09.txt"
+What is the minimum tenure required to be eligible for an incentive plan?,"The minimum tenure required to be eligible for an incentive plan is **90 days from hire date**. This applies to all plans (Plan A, Plan B, and Plan C) in the provided context.",The minimum tenure required is 90 days from hire date.,1.0,0.9,0.8,"plan_design_09.txt, plan_design_14.txt, plan_design_02.txt"
+Which employment status is required for plan eligibility?,"Not found in plan documents.  
+
+(The context mentions tenure and the absence of PIPs as requirements but does not specify an employment status, such as full-time, part-time, etc.)",Full-time employment status is required for plan eligibility.,0.0,0.3,0.0,"eligibility_09.txt, eligibility_05.txt, eligibility_06.txt"
+What revenue types are excluded from the attainment measurement?,"The context does not explicitly specify which revenue types are excluded from the attainment measurement. Therefore, the answer is:  
+
+**Not found in plan documents.**",Renewals and returns are excluded from the net new revenue measurement.,0.0,0.4,0.0,"spm_config_02.txt, spm_config_03.txt, spm_config_08.txt"
+How many days after cycle close is the payout file submitted to payroll?,"The payout file is submitted to payroll on the **5th business day after cycle close**. 
+
+(Source: ""PROCESSING NOTES"" section in all three quarterly payout cycle summaries.)",The payout file is submitted to payroll on the 5th business day after cycle close.,1.0,0.9,0.5,"payout_summary_02.txt, payout_summary_03.txt, payout_summary_04.txt"
+How many calendar days does a rep have to submit a dispute?,"The rep has **15 calendar days** to submit a dispute after payout notification. This is consistent across all provided payout cycle summaries. 
+
+(Source: ""Disputes must be submitted within 15 calendar days of payout notification"" in each cycle's PROCESSING NOTES.)",A rep has 15 calendar days after payout notification to submit a dispute.,1.0,0.9,1.0,"payout_summary_02.txt, payout_summary_07.txt, payout_summary_08.txt"
+What is the CRM source used for the nightly revenue feed?,"The CRM source used for the nightly revenue feed is **Salesforce**.  
+
+(Found in the ""INTEGRATION NOTES"" section of all provided plan documents.)",Salesforce is the CRM source used for the nightly revenue feed.,1.0,0.5,1.0,"spm_config_03.txt, spm_config_02.txt, spm_config_06.txt"
+What HRIS system is used for eligibility and hire date data?,"The context provided does not mention any specific HRIS system used for eligibility and hire date data. 
+
+ANSWER: Not found in plan documents.",Workday is the HRIS system used for eligibility and hire date data.,0.0,0.3,0.0,"eligibility_05.txt, eligibility_03.txt, eligibility_01.txt"
+What does the eligibility_flag field represent in the SPM system?,"In the SPM system, the **eligibility_flag** field is a Boolean value where:  
+- **1** = eligible (participant is eligible for incentives)  
+- **0** = ineligible (participant is excluded due to reasons like PIP, leave, etc.).  
+
+This is consistent across all provided plan configurations (Plan A and Plan C).","The eligibility_flag is a boolean where 1 means eligible and 0 means ineligible due to PIP, leave, or other reasons.",1.0,1.0,0.9,"spm_config_03.txt, spm_config_02.txt, spm_config_06.txt"
+How long are incentive compensation records retained per audit policy?,"Incentive compensation records are retained for 7 years per audit policy, as stated in the ""Data Retention"" control across all provided policy documents.",Records are retained for 7 years per audit standards.,1.0,0.9,0.8,"compliance_03.txt, compliance_01.txt, compliance_05.txt"
+What approval is required before a participant can be enrolled in a plan?,"Approval by a Compensation Director is required before a participant can be enrolled in a plan. This is evidenced by the signatures of Joseph Bailey, Dr. Jennifer Bennett, and Michelle Cooke (Compensation Directors) on the participant eligibility memos.",VP-level sign-off is required before participant enrollment.,0.9,0.9,0.0,"eligibility_09.txt, eligibility_08.txt, eligibility_01.txt"
+What is required to make a manual override to a payout?,"A manual payout edit requires dual approval and an audit log entry. This is found in the ""PROHIBITED ACTIONS"" section of all three policy documents.",A manual override requires dual approval from the Compensation Manager and HR Director.,1.0,1.0,0.8,"compliance_05.txt, compliance_01.txt, compliance_02.txt"
+What time does the nightly CRM revenue feed run?,"The nightly CRM revenue feed runs at **11 PM EST**, as stated in the workflow rules under ""WORKFLOW RULES 2."" in the provided context.",The nightly revenue feed from Salesforce runs at 11 PM EST.,1.0,0.9,0.8,"spm_config_08.txt, spm_config_09.txt, spm_config_04.txt"
+By what day must quota uploads be completed for a new quarter?,"Based on the context provided, quota uploads must be completed by **Day 5 of the new quarter**. 
+
+This is explicitly stated in the workflow rules:  
+**""1. Quota upload must be completed by Day 5 of the new quarter.""**  
+
+(Repeated consistently across all plan configurations in the context.)",Quota uploads must be completed by Day 5 of the new quarter.,1.0,1.0,0.8,"spm_config_01.txt, spm_config_04.txt, spm_config_09.txt"
+What format is the payroll output file?,"The payroll output file format is CSV, UTF-8, pipe-delimited.","The payroll output is a CSV file, UTF-8 encoded and pipe-delimited.",1.0,0.9,0.0,"payout_summary_02.txt, eligibility_05.txt, spm_config_05.txt"
+Are deletions permanently removed from the SPM system?,"The context states that **""Deletions are soft-deleted (flagged, not removed) for compliance retention.""** Therefore, deletions are **not** permanently removed from the SPM system.  
+
+Answer: **No, deletions are soft-deleted (flagged, not permanently removed).**","No, deletions are soft-deleted â€” flagged but not removed â€” for compliance retention.",1.0,0.9,0.8,"spm_config_08.txt, spm_config_09.txt, spm_config_04.txt"
+What is required if plan parameters change mid-cycle?,"According to the context, if plan parameters change mid-cycle, **manual override requires dual approval: Compensation Manager + HR Director**. Additionally, all changes are logged with a timestamp and user ID in the audit trail for compliance retention. 
+
+The retention policy mandates that deletions are soft-deleted (flagged, not removed) and retained for **7 years per CVS audit standards**. 
+
+No other mid-cycle change procedures are mentioned in the provided context.",A written amendment is required for any changes to plan parameters mid-cycle.,1.0,1.0,0.0,"spm_config_10.txt, spm_config_05.txt, spm_config_08.txt"
+What condition disqualifies a participant from receiving a payout?,"A participant is disqualified from receiving a payout if they are **Below Threshold (< 80%)**. This is indicated by the ""Below threshold"" category in the Attainment Distribution section of the summaries.",A participant on a Performance Improvement Plan (PIP) is disqualified from receiving a payout.,1.0,0.9,0.0,"payout_summary_02.txt, payout_summary_09.txt, payout_summary_05.txt"

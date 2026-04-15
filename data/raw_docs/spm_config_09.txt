@@ -1,0 +1,29 @@
+SPM SYSTEM CONFIGURATION GUIDE
+Module: Incentive Plan Administration
+LOB: West Coast | Plan: Plan A
+Version: 2024.Q1
+
+FIELD DEFINITIONS
+   rep_id           : Unique participant identifier (format: REP-XXXX)
+   quota_amount     : Assigned quota in USD for the measurement period
+   actual_revenue   : Net new revenue closed, post-returns, pre-split
+   attainment_pct   : actual_revenue / quota_amount × 100
+   payout_amount    : Calculated incentive based on attainment tier
+   eligibility_flag : Boolean — 1 = eligible, 0 = ineligible (PIP, leave, etc.)
+
+WORKFLOW RULES
+   1. Quota upload must be completed by Day 5 of the new quarter.
+   2. Revenue feed from CRM (Salesforce) runs nightly at 11 PM EST.
+   3. Attainment auto-calculates on revenue feed completion.
+   4. Payout file generated on Day 3 after cycle close; routed to Payroll.
+   5. Manual override requires dual approval: Comp Manager + HR Director.
+
+AUDIT TRAIL
+   All changes to plan parameters are logged with timestamp and user ID.
+   Deletions are soft-deleted (flagged, not removed) for compliance retention.
+   Retention policy: 7 years per CVS audit standards.
+
+INTEGRATION NOTES
+   CRM Source: Salesforce (nightly delta sync)
+   HRIS Source: Workday (used for eligibility_flag and hire date)
+   Output: Payroll flat file (CSV, UTF-8, pipe-delimited)

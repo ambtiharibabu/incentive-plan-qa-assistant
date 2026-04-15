@@ -1,0 +1,25 @@
+QUARTERLY PAYOUT CYCLE SUMMARY
+Cycle: Q1 2024
+Line of Business: Midwest
+Plan: Plan B
+Prepared By: Sales Compensation Operations
+
+SUMMARY STATISTICS
+   Total Enrolled Participants: 25
+   Participants Who Earned Payout: 15
+   Participants Below Threshold: 10
+   Total Incentive Payout: $157,078.91
+
+ATTAINMENT DISTRIBUTION
+   Below threshold (< 80%):  10 reps
+   Tier 1 (80–99%):          5 reps
+   Tier 2 (100–119%):        1 reps
+   Tier 3 (120%+):           1 reps
+
+PROCESSING NOTES
+   Payout file submitted to Payroll on the 5th business day after cycle close.
+   Disputes must be submitted within 15 calendar days of payout notification.
+   Adjustments required: 1 rep tenure recalculation
+
+APPROVAL
+   Reviewed and approved by Compensation Director and VP of Sales Operations.

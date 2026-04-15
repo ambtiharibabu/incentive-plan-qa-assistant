@@ -1,0 +1,30 @@
+INCENTIVE PLAN DESIGN DOCUMENT
+Plan Name: Plan A — Northeast LOB
+Effective Date: January 1, 2024
+Prepared By: Sales Compensation Team
+
+1. ELIGIBILITY
+   Applicable Role: Territory Manager
+   Line of Business: Northeast
+   Minimum Tenure Required: 90 days from hire date
+   Employment Status: Full-time only
+
+2. ATTAINMENT THRESHOLDS
+   Minimum threshold to qualify for payout: 78% of quota
+   Payout cap: 182% of target incentive
+
+3. PAYOUT TIERS
+   Attainment Range    |  Payout %
+   --------------------|----------
+   0 – 77%  |  0% (below threshold — no payout)
+   78–99%     |  50% of target incentive
+   100–119%            |  100% of target incentive
+   120%+               |  150% of target incentive (capped at 182%)
+
+4. MEASUREMENT PERIOD
+   Payout Cycle: Q1 2024
+   Measurement Basis: Net new revenue, excluding renewals and returns
+
+5. APPROVAL
+   This plan requires sign-off from the Regional VP and HR Compensation team
+   before participant enrollment. Changes mid-cycle require written amendment.

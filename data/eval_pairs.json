@@ -1,0 +1,22 @@
+[
+  {"question": "What is the minimum attainment threshold to qualify for a payout?", "ground_truth": "The minimum attainment threshold is between 75% and 85% depending on the plan."},
+  {"question": "What payout percentage does a rep receive at 100-119% attainment?", "ground_truth": "A rep receives 100% of target incentive at 100-119% attainment."},
+  {"question": "What payout percentage does a rep receive above 120% attainment?", "ground_truth": "A rep receives 150% of target incentive above 120% attainment, subject to a payout cap."},
+  {"question": "What is the minimum tenure required to be eligible for an incentive plan?", "ground_truth": "The minimum tenure required is 90 days from hire date."},
+  {"question": "Which employment status is required for plan eligibility?", "ground_truth": "Full-time employment status is required for plan eligibility."},
+  {"question": "What revenue types are excluded from the attainment measurement?", "ground_truth": "Renewals and returns are excluded from the net new revenue measurement."},
+  {"question": "How many days after cycle close is the payout file submitted to payroll?", "ground_truth": "The payout file is submitted to payroll on the 5th business day after cycle close."},
+  {"question": "How many calendar days does a rep have to submit a dispute?", "ground_truth": "A rep has 15 calendar days after payout notification to submit a dispute."},
+  {"question": "What is the CRM source used for the nightly revenue feed?", "ground_truth": "Salesforce is the CRM source used for the nightly revenue feed."},
+  {"question": "What HRIS system is used for eligibility and hire date data?", "ground_truth": "Workday is the HRIS system used for eligibility and hire date data."},
+  {"question": "What does the eligibility_flag field represent in the SPM system?", "ground_truth": "The eligibility_flag is a boolean where 1 means eligible and 0 means ineligible due to PIP, leave, or other reasons."},
+  {"question": "How long are incentive compensation records retained per audit policy?", "ground_truth": "Records are retained for 7 years per audit standards."},
+  {"question": "What approval is required before a participant can be enrolled in a plan?", "ground_truth": "VP-level sign-off is required before participant enrollment."},
+  {"question": "What is required to make a manual override to a payout?", "ground_truth": "A manual override requires dual approval from the Compensation Manager and HR Director."},
+  {"question": "What time does the nightly CRM revenue feed run?", "ground_truth": "The nightly revenue feed from Salesforce runs at 11 PM EST."},
+  {"question": "By what day must quota uploads be completed for a new quarter?", "ground_truth": "Quota uploads must be completed by Day 5 of the new quarter."},
+  {"question": "What format is the payroll output file?", "ground_truth": "The payroll output is a CSV file, UTF-8 encoded and pipe-delimited."},
+  {"question": "Are deletions permanently removed from the SPM system?", "ground_truth": "No, deletions are soft-deleted — flagged but not removed — for compliance retention."},
+  {"question": "What is required if plan parameters change mid-cycle?", "ground_truth": "A written amendment is required for any changes to plan parameters mid-cycle."},
+  {"question": "What condition disqualifies a participant from receiving a payout?", "ground_truth": "A participant on a Performance Improvement Plan (PIP) is disqualified from receiving a payout."}
+]

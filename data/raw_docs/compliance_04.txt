@@ -1,0 +1,27 @@
+INCENTIVE COMPENSATION COMPLIANCE POLICY
+Document ID: COMP-AUDIT-553
+Effective Date: 2026-02-23
+Owner: Sales Compensation Governance Team
+
+PURPOSE
+   This document establishes the controls and audit requirements for all
+   incentive compensation plans administered under the Sales Compensation
+   Operations function.
+
+KEY CONTROLS
+   1. Plan Design Approval: All plans require VP-level sign-off before enrollment.
+   2. Eligibility Verification: HR must confirm tenure and PIP status before payout.
+   3. Dispute Resolution: 15-day window post-notification; escalation to Comp Director.
+   4. Data Retention: All plan docs, eligibility memos, and payout records retained 7 years.
+   5. Separation of Duties: Plan design and payout calculation must be performed by
+      separate team members to prevent conflicts of interest.
+
+PROHIBITED ACTIONS
+   - Retroactive quota changes after cycle close without written amendment
+   - Manual payout edits without dual approval and audit log entry
+   - Sharing participant payout data outside of authorized HR/Finance channels
+
+ANNUAL REVIEW
+   This policy is reviewed annually by the Compensation Governance Committee
+   and updated to reflect changes in regulatory guidance or internal audit findings.
+   Last reviewed: 2026-02-16
